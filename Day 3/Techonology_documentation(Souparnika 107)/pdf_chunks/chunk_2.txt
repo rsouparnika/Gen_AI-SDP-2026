@@ -1,0 +1,58 @@
+0.4 BASIS OF THIS DO CUMENT  
+#1 This document is based on users ’ definitions of web -tool requirements . #2 It’s extended with the author ’s suggestions based on practical experience with 
+similar programs and with theoretical principles for software development . 0.6 SPECIFIC DESIGN CONSIDERATIONS  
+#1 Specifics regarding design of the web -based tool are considered by user 
+requir ements . #2 Specifics regarding the type and amount of the users are also  considered by 
+user requirements . #3 Specifics regarding different countries participating this project such as multi -
+language support and different legislatives shall be considered . Technical documentation for the web -based tool  Page 2 
+Ver. 1.1   
+  
+ 
+ 1 INTRODUCTION  
+#1 This part of the document describes the general properties of the solution. #2 The solution must be web-based. #3 It must use relational database structures for data storing. #4 The solution must be developed for use on all web browsers with at least 10% 
+market -share. #5 Maximal security measures for data storing shall be taken . #6 Maximal security measures for prevention  of unauthorized data access shall 
+be taken. 1.1 PURPOSE  
+#1 This document will be used in solution development and maintaining . #2 It contains the technical specification that shall be respected by the dev eloper 
+during the development. #3 To investor the docu ment serves as a list of capabilities that will be provided 
+by the web -tool. #4 For maintainer it serves as a guide to a better understanding of the 
+architecture and the scope of the solution. 1.2 SCOPE  
+#1 The scope of this document are to present all integral parts that the solution 
+shall include during the life-cycle  of the Restaura project : 
+a. products to be produced;  
+b. functionalities of the products ; 
+c. relevant benefits, objectives and goals as precisely as possible;  
+d. security risks associated with the system;  
+e. consistency  with project documentation . 1.3 DEFINITIONS, ACRONYM S AND ABBREVIATIONS  
+#1 This section define s important  terms, acronyms and abbr eviations used in this 
+document . Project  Restaura: Revitalis ing Historic Buildings through Public -Private 
+Partnership Schemes (CE339)  
+PPP Abbrev iation for Public -Private Partnership  
+User requi rements  Document D.T4.2.1: User Requirements for the web -based tool  
+Technical 
+documentation  All documentation that de fines technical aspects of this project, 
+especially this document  
+WBT  Abbrev iation for Web based tool  
+Component  A part of WBT that is considered as a complete set of 
+functionalities  
+Technical documentation for the web -based tool  Page 3 
+Ver. 1.1   
+  
+ 
+ Solution  Generic name for WBT, the system of the  web-tool and the logic 
+of the tool  
+Investor  Person or institution that is a subscriber of the contract for the 
+WBT development  
+Developer  The person or institution that is to develop the WBT  
+End-user The person that will use the WBT  
+Supervisor  The person that control s the WBT development and is 
+responsible to check the compliance with technical 
+documentation  
+GDPR  European General Data Protection Regulation (GDPR)  - 
+Regulation (EU) 2016/679 of the European Parliament and of the 
+Council of 27 April 2016 on the protection of natu ral persons with 
+regard to the processing of personal data and on the free 
+movement of such data, and repealing Directive 95/46/EC 
+(General Dat a Protection Regulation)   
+  
+1.4 REFERENCES  
+#1 This table contains  the list of reference documents  of the P roject .

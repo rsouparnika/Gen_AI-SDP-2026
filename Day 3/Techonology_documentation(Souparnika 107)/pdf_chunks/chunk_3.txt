@@ -1,0 +1,68 @@
+#2 It should be updated by any change s or revisions  of documents stated below . Num. Title (Applicability & Reference)  Author  Date  Issue  
+Ref1  D.T4.2.1: User Requirements for the web -based 
+tool Mitja Steinbacher,  
+Matjaž Steinbacher  09/2017  1 
+Ref2  D.T4.2.1:  Technical Documentation for the web -
+based tool  Ivi Čakš, Hermes  02/2018  1 
+Technical documentation for the web -based tool  Page 4 
+Ver. 1.1   
+  
+ 
+ 2 SYSTEM OVERVIEW  
+#1 This section introduce s the context and design  of the system . #2 The diagram below explains the main life -cycle components of the WBT : 
+ 
+2.1 SYSTEM CHARACTERISTI CS 
+#1 Systems  characte ristics are described upon the formal demands of the 
+Project . Additional focus of characteristics is given by the Survey analysis 
+contained in U ser requir ements  for the web -based tool : 
+▪ to operate in real -time with no expected extra -traffic time pe riods   
+▪ classical web tool with specific group of users  
+▪ number of concurrent users  is not expected to be very high  
+▪ most important attributes are:  
+▪ functionality  
+▪ accuracy  
+
+Technical documentation for the web -based tool  Page 5 
+Ver. 1.1   
+  
+ 
+ ▪ user friendliness  
+▪ security features to protect data  
+▪ scaleability and maintainance  (future ) 
+▪ divided into an open part (for all users) and a close part (for registered 
+users only)  
+▪ search  engine ( PPP legislation ), information about PPP projects, 
+monitoring of PPP during reporting period and implementaiton  
+▪ guidelines to access PPP projects  
+▪ back -up facilities to protect important data. 2.2 SYSTEM ARCHITECTURE  
+#1 The architecture of the system is explained in the scheme below:  
+ 
+
+Technical documentation for the web -based tool  Page 6 
+Ver. 1.1   
+  
+ 
+ #2 The database layer stores data. It consists of relational database that contains 
+all the data from the system and other com ponents such as different types of 
+files in the file-system. #3 Security layer ensures access control to the specific data that investor 
+specifies. It also serves as the GDPR to ensure  prevention  of personal data 
+abuse . #4 Record layer contains classes that contain data only. It’s not intended to have 
+any functional methods. #5 Controller layer responds to events and invokes data changes or database 
+searches. #6 Presentation layer displays forms, controls, images, document s and reports. It 
+serves as an end -user connection with the system and creates the user-
+experience. 2.3 INFRASTRUCTURE SERVI CES 
+#1 The Infrastructure shall allow only an authorized access to the sy stem. #2 It shall provide  the following functionalities : 
+a. Security  – strong user name/password policy   
+b. Audit  – auditing of user access and data access  
+c. Logging  – automatically creating  change -log for all data  
+Technical documentation for the web -based tool  Page 7 
+Ver. 1.1   
+  
+ 
+ 3 SYSTEM CONTEXT  
+#1 The whole system is constructed as a web solution with different types of 
+access : 
+a. System administrator – inserts cruc ial information such as  information 
+about users  
+b. Local administrator – can perform CRUD operations on single PPP projects   
+c.

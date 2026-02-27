@@ -1,0 +1,43 @@
+9.1.5  Data  
+#1 The component does not have its own data. 9.2 SYSTEM ADMINISTRATIO N 
+#1 System administration is intended only for user (s) with the system 
+administration  rights. Technical documentation for the web -based tool  Page 15 
+Ver. 1.1   
+  
+ 
+ 9.2.1  Type  
+#1 Component must have a common user interface . #2 Look -and-feel of the component must follow  the designing standards of the 
+solution. 9.2.2  Purpose  
+#1 The purpose of the component is to administrate users, roles and country 
+specifics  that are included in the solution. 9.2.3  Function  
+#1 Typical CRUI operations on data which are needed to administrate the 
+system . #2 Investor can specify special requirements or business rules for this group of 
+data. 9.2.4  Subordinates  
+#1 No other component is direc tly subordinate to 9.2. #2 Components 9.3 and 9.4 are indirectly subordinated to 9.2. They implement 
+system settings created by this component. 9.2.5  Data  
+#1 The data component deals with data  tables which contain information about 
+users, roles, countries and user-rights. #2 Special care has to be taken about the personal -data handling and use . #3 A list of data that is marked as personal and the regime of handling them has 
+to be documented separately. 9.3 PROJECT ADMINISTRATI ON 
+#1 Project  administration is intended for us ers with project  administrator rights. 9.3.1  Type  
+#1 Component must have a common user interface. #2 Look -and-feel of the component must follow the designing standards of the 
+whole solution. 9.3.2  Purpose  
+#1 The purpose of a component is to administrate the data of proj ects su ch as 
+project name, timeline, value, description, status  and other data . #2 Additional purposes for this component shall be specified by the investor. Technical documentation for the web -based tool  Page 16 
+Ver. 1.1   
+  
+ 
+ 9.3.3  Function  
+#1 Typical CRUI operations on data which is needed to administrate projects . #2 Investor can specify spec ial business rules that describe which attributes of 
+the project can be visible to a certain role . #3 Functionality of attaching different documents to project s to describe  them 
+more in details shall be performed. 9.3.4  Subordinates  
+#1 No other component is directly subordinate to 9.3. #2 Component 9.4 is indirectly subordinate to 9.3. It implements projects settings 
+created by this component. 9.3.5  Data  
+#1 The component deals with data -tables which contain information about 
+projects and documents attached. #2 Additional ly, the data component uses data about users, roles, countries and 
+user-rights. #3 Special care has to be taken about personal -data usage. #4 A list of data that is marked as personal and the regime of handling them has 
+to be documented separately. 9.4 PROJECT -GRID  
+#1 Project -grid is intended for every user to list available projects and to see their 
+details and documents attached. #2 It should be available for registered users only. 9.4.1  Type  
+#1 Component must have a common user interface. Data should be reachable 
+with as few clicks as possible. #2 Look -and-feel of the component must follow the designing standards of the 
+whole solution.

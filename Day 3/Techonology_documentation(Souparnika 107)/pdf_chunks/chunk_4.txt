@@ -1,0 +1,46 @@
+Registered user – can access more detailed information about PPP 
+projects   
+d. Unregistered user – can access common information about projects, PPP 
+legislatio n etc. #2 The system consists of it s own data and links to other data sources (data  files, 
+web pages…). #3 The solution must be created using common components that can be used on 
+wide set of web browsers. Technical documentation for the web -based tool  Page 8 
+Ver. 1.1   
+  
+ 
+ 4 SYSTEM DESIGN  
+#1 System will be designed following the traditional waterfall method. #2 All the documentation th at is created during the system  design shall be added 
+to this document . The list of additional documents is provided in Chapter 11 of 
+this document. 4.1 DESIGN METHOD AND ST ANDARDS  
+#1 The decision about the design method and design standards is left to the 
+developer . #2 The selected method and standards shall be strictly implemented during the 
+development cycle. #3 The implementation of methods and standards shall provide consistency to 
+the system and guarantee  scalable and maintainable  usage with possibility to 
+further development of the solution (if necessary ). 4.2 DOCUMENTATION STANDA RDS  
+#1 The developer can propose an own documentation standard . #2 If developer  proposes no standard, a commonly accepted documentation  
+standards must be used . #3 A brief description of documentation standard should be included in chapter 
+11. 4.3 NAMING CONVENTIONS  
+#1 Developer is obliged to use a naming convention (consistent) for all the 
+objects and elements of the solution . #2 The naming convention should shall be appended as a part of the technical 
+documentation together with the solution and has to be revi ewed by the 
+investor . 4.4 PROGRAMMING STANDARD S 
+#1 Programming standards of the developer shall follow commonly accepted 
+good prac tices for the development of the software . #2 Programming standards need not be documented in the technical 
+documentation of the solution. 4.5 SOFTWARE DEVELOPMENT  TOOLS  
+#1 The decision about software development tools is completely up to the 
+developer. Investor has  no particular preferences in this respect as long as 
+development tools enable a full functionality of the web -tool according to main 
+user requirements (User Requirements for the Web -based Tool) . Technical documentation for the web -based tool  Page 9 
+Ver. 1.1   
+  
+ 
+ 4.6 OUTSTANDING ISSUES  
+#1 Outstanding issues in this document are a ny unresolved issues about  the 
+web-based tool that are covered by the Technical documentation for the web -
+based tool . #2 Unresolved issues  are designated by the TBD (to -be-defined)  
+#3 In all version s of all subordinate documents to this document the same 
+documenting standard shall be used . #4 By default , a final version of any document shall not be designated by TBD . #5 If for some reason TBD’s are included in final version of the document , the 
+way of resolving the se issues shall be provided . 4.7 DECOMPOSIT ION DESCRIPTION  
+#1 The solution has to be separated into parts . The scheme of the parts : 
+  
+#2 Each part of the solution can  be a single module or can be merged with any 
+other part.

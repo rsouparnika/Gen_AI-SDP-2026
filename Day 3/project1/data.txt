@@ -1,0 +1,41 @@
+RAG stands for Retrieval-Augmented Generation. It is a technique where a language model uses external documents to generate more accurate answers.
+
+Python is a high-level programming language widely used for web development, data analysis, artificial intelligence, and automation.
+
+NumPy is a Python library for numerical computing. It allows you to work with arrays and matrices efficiently, and provides functions for linear algebra, Fourier analysis, and random number generation.
+
+Pandas is a Python library for data manipulation and analysis. It provides data structures like DataFrames that make working with structured data easy.
+
+Machine learning is a branch of artificial intelligence that allows computers to learn patterns from data without being explicitly programmed.
+
+Scikit-learn is a Python library that provides simple and efficient tools for machine learning, including classification, regression, clustering, and dimensionality reduction.
+
+Natural Language Processing (NLP) is a field of AI focused on the interaction between computers and human language, enabling tasks like sentiment analysis, translation, and summarization.
+
+OpenAI provides various AI models including GPT-4, GPT-4o-mini, and GPT-3.5 for natural language understanding and generation.
+
+Deep learning is a subset of machine learning that uses neural networks with multiple layers to model complex patterns in data.
+
+A function in Python is a block of code that performs a specific task and can be reused throughout a program.
+
+List comprehensions in Python provide a concise way to create lists based on existing lists or iterables.
+
+Version control systems like Git allow developers to track changes in code, collaborate with others, and maintain a history of their projects.
+
+Virtual environments in Python, created with `venv` or `virtualenv`, help isolate project dependencies to avoid conflicts between packages.
+
+APIs (Application Programming Interfaces) allow different software systems to communicate with each other in a standardized way.
+
+Regular expressions are patterns used to match character combinations in strings, useful for search, validation, and text manipulation tasks.
+
+Recursion in programming is a technique where a function calls itself in order to solve a problem iteratively or break it into smaller parts.
+
+Data visualization libraries like Matplotlib and Seaborn help Python developers create graphs and charts to better understand data.
+
+Object-oriented programming (OOP) is a paradigm where data and functions are bundled into objects, supporting concepts like inheritance, encapsulation, and polymorphism.
+
+JSON (JavaScript Object Notation) is a lightweight data interchange format commonly used for APIs and configuration files.
+
+Unit testing in Python can be done with the `unittest` or `pytest` frameworks to ensure code behaves as expected and to catch bugs early.
+
+Docker allows developers to containerize applications, bundling code and dependencies into portable, reproducible environments.

@@ -1,0 +1,64 @@
+9.4.2  Purpose  
+#1 The purpose of a component is to list the available projects and to see their 
+details and documents attached . #2 With a single click every document attached shall be ope ned with its default 
+programme. #3 Additional purposes for this component may be specified by investor. Technical documentation for the web -based tool  Page 17 
+Ver. 1.1   
+  
+ 
+ 9.4.3  Function  
+#1 Typical grid with functionalities of browsing, searching and filtering data . #2 Investor can specify special business rules that describe which attributes of 
+the project can be visible to a certain user or role . 9.4.4  Subordinates  
+#1 No other component is directly or indirectly subordinate to 9.4. 9.4.5  Data  
+#1 The component deals with data -tables which contain information about 
+projects and documents attached. #2 Additionally , it uses data about users, roles, countries and user -rights. Technical documentation for the web -based tool  Page 18 
+Ver. 1.1   
+  
+ 
+ 10 REQUIREMENTS TRACEAB ILITY MATRIX  
+#1 This table  summarises how each software requirement has been met in this 
+document. #2 The s upervisor takes care of filling -in this table with accurate data during the 
+WBT development and implementation. System Req. Number  System Ref. Item  Component 
+Identifier  Component Item  
+    
+    
+    
+    
+    
+    
+Technical documentation for the web -based tool  Page 19 
+Ver. 1.1   
+  
+ 
+ 11 ADDITIONAL DOCUMENTS  DESCRIBING THE LIFE -CYCLE OF 
+THE SOLUTION  
+#1 This table contains the list of all documents regarding technical part of the 
+solution . #2 Especially documents discussed in chapters 4 – 8 will be listed in this table. #3 The supervisor is responsible for filling in this table with accurate data during 
+the WBT life-cycle . Doc.ID  Doc name  Description  Author  Last revision  
+Version  Date  
+      
+      
+      
+      
+      
+      
+Technical documentation for the web -based tool  Page 20 
+Ver. 1.1   
+  
+ 
+ DOCUMENT CONTROL  
+Title:  Technical documentation for the web -based  tool 
+Issue:  Issue 1  / Draft 1  
+Date:  31.01.2018  
+Author:  Ivi Čakš  
+Filename:  Technical documentation for the web -based tool  
+Control:  Reissue as complete document only  
+DOCUMENT SIGNOFF  
+Nature of Signoff  Person  Signature  Date  Role  
+Author  
+ Ivi Čakš     
+Reviewer  
+ Mitja Steinbacher     
+DOCUMENT CHANGE RECO RD 
+Date  Version  Author  Change Details  
+31.01.2018  Issue 1 Draft 1  First complete draft  
+23.02.2018  Issue 1 Draft 2  Mitja Steinbacher  Language corrections
